@@ -1,0 +1,31 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Hospedagem</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Pousada Serra Azul</h1>
+        <h2>Calculadora de Hospedagem</h2>
+
+        <label>Quantidade de noites:</label>
+        <input type="number" id="noites" value="3">
+
+        <label>Quantidade de hóspedes:</label>
+        <input type="number" id="hospedes" value="2">
+
+        <button onclick="calcularHospedagem()">
+            Calcular valor
+        </button>
+
+        <div id="resultado"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

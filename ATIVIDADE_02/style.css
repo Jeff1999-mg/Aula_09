@@ -1,0 +1,44 @@
+
+/* Identidade visual da barbearia */
+
+body {
+    background-color: #111111;
+    color: #f5f5f5;
+}
+
+/* Títulos dourados */
+h1, h2, h5 {
+    color: #d4a017;
+}
+
+/* Personalização dos cards */
+.card {
+    background-color: #222222;
+    color: #f5f5f5;
+    border: 1px solid #d4a017;
+}
+
+/* Títulos dos cards */
+.card-title {
+    color: #d4a017;
+}
+
+/* Botão do WhatsApp */
+.btn-warning {
+    background-color: #d4a017;
+    border-color: #d4a017;
+    color: #111111;
+    font-weight: bold;
+}
+
+/* Efeito ao passar o mouse */
+.btn-warning:hover {
+    background-color: #b8860b;
+    border-color: #b8860b;
+    color: #ffffff;
+}
+
+/* Rodapé */
+footer {
+    border-top: 1px solid #d4a017;
+}

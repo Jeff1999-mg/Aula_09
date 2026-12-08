@@ -1,0 +1,104 @@
+
+:root {
+    --cor-primaria: #7c4a1e;
+    --cor-fundo: #fdf6ec;
+    --cor-texto: #333333;
+    --cor-branca: #ffffff;
+    --cor-borda: #dddddd;
+
+    --fonte-principal: Arial, sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--fonte-principal);
+    color: var(--cor-texto);
+    background-color: var(--cor-fundo);
+    line-height: 1.6;
+}
+
+/* Cabeçalho */
+header {
+    background-color: var(--cor-primaria);
+}
+
+.navbar {
+    padding: 16px 0;
+}
+
+.navbar-brand {
+    color: var(--cor-branca);
+    font-weight: bold;
+}
+
+.navbar-brand:hover {
+    color: var(--cor-branca);
+}
+
+.navbar .nav-link {
+    color: var(--cor-branca);
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link:focus {
+    color: #f5d6b5;
+}
+
+/* Botão hambúrguer */
+.navbar-toggler {
+    border-color: var(--cor-branca);
+}
+
+/* Conteúdo */
+main {
+    background-color: var(--cor-fundo);
+}
+
+section {
+    padding: 24px 0;
+}
+
+h2 {
+    margin-bottom: 12px;
+    color: var(--cor-primaria);
+}
+
+section p {
+    margin-bottom: 12px;
+}
+
+/* Cards dos produtos */
+.card {
+    height: 100%;
+    background-color: var(--cor-branca);
+    border: 1px solid var(--cor-borda);
+    border-radius: 8px;
+    transition: transform 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+}
+
+.card-title {
+    color: var(--cor-primaria);
+    font-weight: bold;
+}
+
+.card-text {
+    color: var(--cor-texto);
+}
+
+/* Rodapé */
+footer {
+    background-color: var(--cor-primaria);
+    color: var(--cor-branca);
+    padding: 16px 0;
+}
+
+footer p {
+    margin-bottom: 0;
+}

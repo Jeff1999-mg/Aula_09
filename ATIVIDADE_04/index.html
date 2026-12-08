@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Restaurante Sabor Caseiro</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- CSS personalizado -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar navbar-expand-md" data-bs-theme="dark">
+            <div class="container">
+
+                <a class="navbar-brand" href="#inicio">
+                    Restaurante Sabor Caseiro
+                </a>
+
+                <!-- Botão do menu para celular -->
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#menu-restaurante" aria-controls="menu-restaurante" aria-expanded="false"
+                    aria-label="Abrir menu">
+
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Menu de navegação -->
+                <div class="collapse navbar-collapse" id="menu-restaurante">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="#inicio">Início</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#cardapio">Cardápio</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#contato">Contato</a>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="inicio">
+            <div class="container">
+                <h2>Comida caseira feita com carinho!</h2>
+
+                <p>
+                    Venha experimentar refeições deliciosas,
+                    preparadas com ingredientes frescos e muito sabor.
+                </p>
+            </div>
+        </section>
+
+        <section id="cardapio">
+            <div class="container">
+
+                <h2>Nosso Cardápio</h2>
+
+                <!-- Grid responsivo do Bootstrap -->
+                <div class="row g-3">
+
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <article class="prato">
+                            <h3>Feijoada completa</h3>
+                            <p>
+                                Arroz, feijão, bife acebolado e batata frita.
+                            </p>
+                        </article>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <article class="prato">
+                            <h3>Frango grelhado</h3>
+                            <p>
+                                Frango grelhado com salada e legumes.
+                            </p>
+                        </article>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <article class="prato">
+                            <h3>Lasanha à bolonhesa</h3>
+                            <p>
+                                Lasanha à bolonhesa.
+                            </p>
+                        </article>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section id="contato">
+            <div class="container">
+                <h2>Entre em contato</h2>
+
+                <p>Telefone: (31) 99999-9999</p>
+                <p>E-mail: contato@saborcaseiro.com.br</p>
+                <p>Endereço: Rua das Flores, 100 - Centro</p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; Restaurante Sabor Caseiro</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript do Bootstrap -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

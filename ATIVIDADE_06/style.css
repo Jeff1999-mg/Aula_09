@@ -1,0 +1,103 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff7ed;
+    color: #49345f;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #654394;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+header h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+header h2 {
+    font-size: 20px;
+    font-weight: normal;
+}
+
+header p {
+    margin-top: 15px;
+}
+
+main {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+h3 {
+    color: #654394;
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+ul {
+    list-style: none;
+}
+
+li {
+    padding: 8px;
+    font-size: 18px;
+}
+
+.sabores p {
+    margin-top: 15px;
+}
+
+.conta p {
+    margin: 10px 0;
+}
+
+.resultado {
+    background-color: #eee5f8;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+#total {
+    color: #654394;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+footer {
+    background-color: #654394;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 28px;
+    }
+
+    main {
+        margin: 20px auto;
+    }
+}
